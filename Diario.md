@@ -11,7 +11,7 @@
 </body>
 </html>
 
--Los atributos son propiedades y van en 2
--Todo lo que se ponga entre comillas lo identifica como una unidad
+-Los atributos son propiedades y van en 2 <br>
+-Todo lo que se ponga entre comillas lo identifica como una unidad <br>
 
 
