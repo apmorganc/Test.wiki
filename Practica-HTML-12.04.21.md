@@ -36,7 +36,7 @@ Entre otros nombres, es un mamífero carnívoro de la familia Felidae. Es una su
 
  <p>Haz click <a href="#">aqui</a> para mas fotos de gatos</p>
 
-<h3>Caracteristicas de los gatos:</h3>
+<h3>Características de los gatos:</h3>
 <main>
 
   <p> Cosas que aman los gatos:</p>
@@ -54,7 +54,7 @@ Entre otros nombres, es un mamífero carnívoro de la familia Felidae. Es una su
   </ol>
   </ul>
   
-<h4>Paginas adicionales de informacion:</h4>
+<h4>Paginas adicionales de información:</h4>
 
 <a href="https://es.wikipedia.org/wiki/Felis_silvestris_catus" target="_blank"> Wikipedia - Gatos </a> <br>
 <a href="#"> Gatopedia</a>
